@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+<title id="title">ЗооКрым — белый какаду на ветке в круглой рамке</title>
+<defs>
+  <radialGradient id="back" cx="38%" cy="25%" r="82%">
+    <stop stop-color="#dbe7e0"/>
+    <stop offset=".6" stop-color="#bcd3c9"/>
+    <stop offset="1" stop-color="#8fad9d"/>
+  </radialGradient>
+  <linearGradient id="crest" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#f7e9a8"/>
+    <stop offset=".55" stop-color="#e6c45e"/>
+    <stop offset="1" stop-color="#c49c38"/>
+  </linearGradient>
+  <linearGradient id="feathers" x1="0" y1="0" x2=".9" y2="1">
+    <stop stop-color="#fffefa"/>
+    <stop offset=".55" stop-color="#f7f4ec"/>
+    <stop offset="1" stop-color="#dedbd2"/>
+  </linearGradient>
+  <linearGradient id="branch" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#b88254"/>
+    <stop offset="1" stop-color="#795231"/>
+  </linearGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="7" result="noise"/>
+    <feColorMatrix in="noise" type="saturate" values="0" result="gray"/>
+    <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope=".08"/></feComponentTransfer>
+    <feBlend in="SourceGraphic" in2="soft" mode="multiply"/>
+  </filter>
+</defs>
+
+<circle cx="512" cy="512" r="486" fill="#183d33"/>
+<circle cx="512" cy="512" r="470" fill="none" stroke="#c6a373" stroke-width="18"/>
+<circle cx="512" cy="512" r="470" fill="none" stroke="#f1d9ae" stroke-width="5" stroke-dasharray="28 16" opacity=".75"/>
+<circle cx="512" cy="512" r="440" fill="url(#back)" stroke="#285447" stroke-width="6"/>
+<circle cx="512" cy="512" r="412" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="4 12" opacity=".5"/>
+
+<g filter="url(#grain)">
+  <!-- branch -->
+  <path d="M194 752c201-39 385-44 634-4 15 2 23 14 20 28-2 13-12 21-25 20-239-35-421-31-621 4-17 3-30-8-29-23 1-12 9-21 21-25Z" fill="url(#branch)" stroke="#67452d" stroke-width="5"/>
+  <path d="M235 766c196-31 371-34 555-3" fill="none" stroke="#dfb17c" stroke-width="6" opacity=".45"/>
+  <path d="M696 741c26-35 55-58 91-72" fill="none" stroke="#795231" stroke-width="22" stroke-linecap="round"/>
+  <g fill="#7fa081" opacity=".9">
+    <ellipse cx="735" cy="694" rx="34" ry="15" transform="rotate(-28 735 694)"/>
+    <ellipse cx="769" cy="668" rx="30" ry="13" transform="rotate(-16 769 668)"/>
+    <ellipse cx="714" cy="716" rx="26" ry="12" transform="rotate(-48 714 716)"/>
+  </g>
+
+  <!-- tail -->
+  <path d="M464 678c-10 61-26 115-39 162 27 16 54 21 81 17l17-116 14 116c28 3 55-3 80-19-15-55-33-108-51-160Z" fill="#f1e5b1" stroke="#b5a36f" stroke-width="4"/>
+  <path d="M471 717c-6 47-17 91-28 123m58-126-12 141m44-138 9 136m17-138 24 122" fill="none" stroke="#c9ae58" stroke-width="3" opacity=".62"/>
+
+  <!-- body -->
+  <path d="M421 440c-49 23-69 78-63 151 7 91 52 151 125 159 75 8 129-47 134-129 4-73-26-138-79-170Z" fill="url(#feathers)" stroke="#93a39a" stroke-width="5"/>
+  <path d="M544 465c50 18 67 67 62 120-6 61-31 95-66 111-13-14-17-33-17-54 27-46 28-105 0-148Z" fill="#eeeee4" stroke="#abb3a9" stroke-width="4"/>
+  <path d="M411 479c-32 29-41 74-32 123 7 39 23 66 44 81 18-7 25-26 25-52-19-49-21-99-9-143Z" fill="#faf9f3" stroke="#b1b6ab" stroke-width="4"/>
+
+  <!-- head and head feathers -->
+  <path d="M419 377c4-49 45-76 86-67 53 11 78 51 73 97-4 34-18 63-47 82-34 21-82 13-108-8-37-27-53-69-38-101 8-16 21-25 34-26Z" fill="url(#feathers)" stroke="#93a39a" stroke-width="5"/>
+  <path d="M407 371c-15-86-50-142-94-191 56 27 98 88 119 158-7-74-2-127-22-190 55 54 78 126 66 188 34-54 51-99 51-148 33 67 13 124-26 163 53-29 85-60 109-100-7 62-47 102-102 126Z" fill="url(#crest)" stroke="#a98c43" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M413 364c-19-89-51-146-84-185 49 20 91 84 117 160" fill="#fffdf5" stroke="#bfb59c" stroke-width="5"/>
+  <g fill="none" stroke="#fff2bd" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M457 364c-2-74-11-129-30-178m50 175c23-40 36-79 39-121m-27 142c50-21 82-47 106-80"/>
+  </g>
+
+  <!-- beak and eye -->
+  <path d="M406 399c-31-6-50 8-50 35 0 24 17 39 43 42 11-12 18-27 18-43 0-13-3-24-11-34Z" fill="#42514d" stroke="#2b3b35" stroke-width="5"/>
+  <path d="M403 431c-7 21-1 37 19 41 11-8 17-23 15-39-10 8-21 8-34-2Z" fill="#2f4039"/>
+  <circle cx="469" cy="401" r="25" fill="#e9ece5" stroke="#8d9e95" stroke-width="4"/>
+  <circle cx="470" cy="402" r="16" fill="#273b33"/>
+  <circle cx="477" cy="395" r="5" fill="#fff"/>
+  <path d="M436 543q15 14 29 0m25 17q15 14 29 0m33-2q15 14 28 0m-132 34q15 14 29 0m26 18q15 14 29 0m-81 28q15 14 29 0m26 17q15 14 29 0" fill="none" stroke="#bfc5b8" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+
+  <!-- bell -->
+  <path d="M401 480c4-11 14-16 25-12" fill="none" stroke="#6d4c39" stroke-width="5"/>
+  <path d="M405 487c-13 8-20 24-20 40l-9 10c15 14 50 18 69 7l-8-11c3-19-5-35-19-43Z" fill="#a94d34" stroke="#6b3827" stroke-width="4"/>
+  <path d="M380 537c16 9 46 11 64 5" fill="none" stroke="#dd9a74" stroke-width="4"/>
+  <circle cx="411" cy="546" r="6" fill="#65372a"/>
+
+  <!-- feet -->
+  <path d="M438 720c-18 6-29 21-29 40 0 14 6 24 15 24 4 0 5-8 5-18 0-10 8-18 19-21m73-25c18 6 29 21 29 40 0 14-6 24-15 24-4 0-5-8-5-18 0-10-8-18-19-21" fill="#68756b" stroke="#43524a" stroke-width="5" stroke-linecap="round"/>
+  <path d="M443 739c-4 18-4 34 4 47m65-47c4 18 4 34-4 47" fill="none" stroke="#43524a" stroke-width="4" stroke-linecap="round"/>
+</g>
+</svg>

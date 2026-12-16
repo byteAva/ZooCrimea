@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+coverage/
+*.lcov
+.playwright/
+test-results/
+playwright-report/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Production / local archives
+archives/
+backups/
+*.zip
+*.tar.gz
+*.sql.gz
+*.dump
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+secrets.json
+
+# Temporary and preview artifacts
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.vercel
+.turbo
+.cache/
+.tmp/
+.temp/
+.preview-check/
+.design-check/
+.design-review/
+.redesign-review/
+.logo-preview.png
+.new-logo-preview.png
+.logo-site-preview.png
+.logo-mobile-preview.png
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.swp
+*.swo
+*~
